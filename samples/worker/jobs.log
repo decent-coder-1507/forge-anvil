@@ -1,0 +1,6 @@
+2026-11-30 10:00:00,001 INFO worker.queue: picked job 7
+2026-11-30 10:00:03,207 ERROR worker.queue: job 7 failed: KeyError 'email'
+2026-11-30 10:05:00,001 INFO worker.queue: picked job 8
+2026-11-30 10:05:01,844 ERROR worker.queue: job 8 failed: KeyError 'email'
+
+2026-11-30 10:06:12,400 DEBUG worker.queue: retry budget 2 left
